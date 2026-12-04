@@ -1,0 +1,5 @@
+Address/AddressBook/TestAddressBook.class
+Address/AddressBook/Model/TestBookStore.class
+Address/AddressBook/Controller/TestAddressController.class
+Address/AddressBook/Service/TestAddressService.class
+Address/AddressBook/Repository/TestAddressRepo.class
